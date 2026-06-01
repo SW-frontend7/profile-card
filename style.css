@@ -1,0 +1,89 @@
+/* ===== إعدادات عامة ان شاء الله===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #141414;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px; /* علشان الموبايل ماتلزقش */
+}
+
+/* ===== الكارت الرئيسي ===== */
+.profile-card {
+  background-color: #1f1f1f;
+  color: #fff;
+  width: 350px;
+  border-radius: 15px;
+  text-align: center;
+  padding: 30px 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== الصورة الشخصية ===== */
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 18px;
+  display: block;
+  border: 4px solid rgba(255,255,255,0.06);
+}
+
+/* ===== النصوص ===== */
+.name {
+  font-size: 22px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.location {
+  color: #c1ff72; /* color */
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.bio {
+  font-style: italic;
+  color: #cfcfcf;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* ===== الروابط / الأزرار ===== */
+.links {
+  width: 100%;
+}
+
+.link {
+  display: block;
+  background-color: #333;
+  color: #fff;
+  text-decoration: none;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+/* ===== تأثير عند المرور ===== */
+.link:hover {
+  transform: translateY(-3px);
+  background-color: #c1ff72;
+  color: #141414;
+}
+
+/* =====  ميديا كويري للموبايل وربنا يستر===== */
+@media (max-width: 400px) {
+  .profile-card { width: 100%; padding: 24px; border-radius: 12px; }
+  .profile-img { width: 90px; height: 90px; }
+  .name { font-size: 20px; }
+}
+
